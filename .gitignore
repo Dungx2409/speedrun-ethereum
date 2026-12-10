@@ -1,0 +1,27 @@
+# Dependencies
+**/node_modules
+**/.yarn/cache
+**/.yarn/install-state.gz
+
+# Environment & Secrets (NEVER commit .env)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Next.js / Vercel
+**/.next
+**/out
+**/.vercel
+
+# Hardhat artifacts & cache
+**/cache
+**/artifacts
+**/types
+**/generated
+**/deployments/default
+**/deployments/localhost
+**/*.tsbuildinfo
+
+# OS / IDE
+.DS_Store
+Thumbs.db
